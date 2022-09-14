@@ -13,10 +13,6 @@ This fork doesn't require FMD2.
 * Docker image available
 * Manga specific configuration
 
-## [RUN MANGA-TAGGER WITH DOCKER WIKI PAGE](Running-Manga-Tagger-with-Docker)
-
-Click the section title to go to the page where all environment variables are explained and a template of the `docker-compose.yml` file
-
 ## Exceptions Feature
 Exceptions force mangatagger to parse a series name as X in anilist.
 
