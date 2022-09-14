@@ -13,4 +13,30 @@ This fork doesn't require FMD2.
 * Docker image available
 * Manga specific configuration
 
-[GO TO DOCKER WIKI PAGE](Running-Manga-Tagger-with-Docker)
+## [RUN MANGA-TAGGER WITH DOCKER WIKI PAGE](Running-Manga-Tagger-with-Docker)
+
+Click the section title to go to the page where all environment variables are explained and a template of the `docker-compose.yml` file
+
+## Exceptions Feature
+Exceptions force mangatagger to parse a series name as X in anilist.
+
+Used when anilist is not able to parse the filename that we are sending to their api.
+
+### How to use
+
+Create a file named "exceptions.json" in your configured "data" folder to force MT to fetch metadata of a specific manga.
+To make it clearer here's an example.
+```json
+{
+  "Shi ni Modori, Subete wo Sukuu Tame ni Saikyou He to Itaru": {
+    "anilist_title": "Shi ni Modori, Subete wo Sukuu Tame ni Saikyou He to Itaru @comic",
+    "format": "MANGA",
+    "adult": false
+  }
+}
+```
+Our series title is `Shi ni Modori, Subete wo Sukuu Tame ni Saikyou He to Itaru`
+
+AniList only finds the light novel entry. 
+
+When this exception is created, AniList will search `Shi ni Modori, Subete wo Sukuu Tame ni Saikyou He to Itaru @comic` in its database thus returning the actual Manga entry.
