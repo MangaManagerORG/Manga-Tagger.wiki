@@ -28,11 +28,20 @@ To make it clearer here's an example.
     "anilist_title": "Shi ni Modori, Subete wo Sukuu Tame ni Saikyou He to Itaru @comic",
     "format": "MANGA",
     "adult": false
+  },
+  "Sweet Home (KIM Carnby)": {
+    "anilist_id": 100954,
+    "format": "MANGA",
+    "adult": false
   }
 }
 ```
-Our series title is `Shi ni Modori, Subete wo Sukuu Tame ni Saikyou He to Itaru`
+For the series title `Shi ni Modori, Subete wo Sukuu Tame ni Saikyou He to Itaru`
 
-AniList only finds the light novel entry. 
+AniList only finds the light novel entry . 
 
 When this exception is created, AniList will search `Shi ni Modori, Subete wo Sukuu Tame ni Saikyou He to Itaru @comic` in its database thus returning the actual Manga entry.
+
+For the series title `Sweet Home (KIM Carnby)` there are 2 Mangas with the title `Sweet Home` on Anilist, to ensure that the exception is tagged with the right series information we can take the id from the URL: https://anilist.co/manga/**100954**/Sweet-Home/
+
+If you add both the ID, and the title to an exception the ID will take precedence.
