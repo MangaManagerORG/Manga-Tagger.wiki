@@ -73,9 +73,9 @@ These are what each volume is for. Change your values in your `docker-compose.ym
 ## User Settings
 
 ### MANGA_TAGGER_IMAGE_COVER
-Should MangaTagger append the series cover to every chapter. 
+Should MangaTagger append the series cover to every chapter or the first chapter.
 
-- Values: `true`|`false`
+- Values: `true`|`false`|`first`
 
 ### MANGA_TAGGER_ADULT_RESULT
 Enable adult result.
