@@ -1,3 +1,5 @@
+# Note: Not compatible with python 3.10 or higher untill numpy module is available in those python versions.
+
 ## Downloading and Running Manga-Tagger
 Requirements:
 - git
